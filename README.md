@@ -21,3 +21,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 MIT — see [LICENSE](./LICENSE).
 Privacy: [PRIVACY.md](./PRIVACY.md) · Terms: [TERMS.md](./TERMS.md) · Security: [SECURITY.md](./SECURITY.md)
+
+## Automation
+
+This README was updated as a test of the repository's issue-to-PR automation (issue #13).
